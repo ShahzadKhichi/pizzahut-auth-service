@@ -20,6 +20,23 @@ describe('POST /auth/register', () => {
       //Assert
       expect(response.status).toBe(201);
     });
+
+    it('should return a valid json', async () => {
+      //AAA
+
+      //Arrange
+      const user = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: 'shahzad@khichi.com',
+        password: 'password123',
+      };
+      //Act
+      const response = await request(app).post('/auth/register').send(user);
+
+      //Assert
+      expect(response.headers['content-type']).toMatch(/json/);
+    });
   });
 
   describe('Given missing fields', () => {});
