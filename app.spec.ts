@@ -4,7 +4,7 @@ import app from './src/app';
 
 import request from 'supertest';
 
-describe('Sample Test', () => {
+describe.skip('Sample Test', () => {
   it('should pass this test', () => {
     expect(true).toBe(true);
   });

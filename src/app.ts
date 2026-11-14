@@ -4,15 +4,20 @@ import type { NextFunction, Request, Response } from 'express';
 import express from 'express';
 import logger from './config/logger';
 import creatHttpError, { HttpError } from 'http-errors';
+import authRoutes from './routes/auth';
 
 const app = express();
 
 app.get('/', (req, res) => {
   // const err = creatHttpError(404, 'Not Found');
   // throw err;
-  res.send('Hello, World');
+  res.send('server is healthy');
 });
 
+//auth routes
+app.use('/auth', authRoutes);
+
+//global error handler
 app.use((err: HttpError, req: Request, res: Response, next: NextFunction) => {
   logger.error(err.message);
   const statusCode = err.status || 500;
