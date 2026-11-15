@@ -1,5 +1,7 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable no-unused-vars */
+//global place
+import 'reflect-metadata';
 import type { NextFunction, Request, Response } from 'express';
 import express from 'express';
 import logger from './config/logger';
