@@ -26,3 +26,39 @@
 {"level":"info","message":"Server is running on port ","port":"5000","timestamp":"2026-11-17T17:46:53.689Z"}
 {"level":"info","message":"Server is running on port ","port":"5000","timestamp":"2026-11-20T01:38:54.849Z"}
 {"level":"info","message":"Server is running on port ","port":"5000","timestamp":"2026-11-20T01:43:59.875Z"}
+{"level":"error","message":"Cannot destructure property 'firstName' of 'req.reqbody' as it is undefined.","timestamp":"2026-11-20T02:02:47.786Z"}
+{"level":"error","message":"Cannot destructure property 'firstName' of 'req.reqbody' as it is undefined.","timestamp":"2026-11-20T02:02:47.813Z"}
+{"level":"error","message":"Cannot destructure property 'firstName' of 'req.reqbody' as it is undefined.","timestamp":"2026-11-20T02:02:47.826Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:01.770Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:01.796Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:01.808Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:29.599Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:29.625Z"}
+{"level":"error","message":"userService is not defined","timestamp":"2026-11-20T02:05:29.638Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:06:08.774Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:06:08.800Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:06:08.810Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:07:51.365Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:07:51.392Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:07:51.404Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:08:57.275Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:08:57.302Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:08:57.314Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:05.854Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:05.879Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:05.892Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:16.108Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:16.132Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:09:16.143Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:10:06.953Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:10:07.021Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'create')","timestamp":"2026-11-20T02:10:07.045Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:09.679Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:09.743Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:09.759Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:37.748Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:37.818Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:11:37.830Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.053Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.130Z"}
+{"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.153Z"}
