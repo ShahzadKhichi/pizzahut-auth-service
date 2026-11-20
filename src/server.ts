@@ -1,3 +1,4 @@
+import 'reflect-metadata';
 import { Config } from './config';
 import logger from './config/logger';
 import app from './app';

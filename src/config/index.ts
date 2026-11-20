@@ -1,5 +1,6 @@
 import { config } from 'dotenv';
 import path from 'path';
+
 config({
   path: path.join(import.meta.dirname, `../../.env.${process.env.NODE_ENV}`),
 });

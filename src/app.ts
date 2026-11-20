@@ -16,6 +16,8 @@ app.get('/', (req, res) => {
   res.send('server is healthy');
 });
 
+app.use(express.json());
+
 //auth routes
 app.use('/auth', authRoutes);
 

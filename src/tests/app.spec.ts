@@ -1,6 +1,6 @@
 import { describe, it, expect } from '@jest/globals';
-import { calculateSum } from './src/utils';
-import app from './src/app';
+import { calculateSum } from '../utils';
+import app from '../app';
 
 import request from 'supertest';
 
