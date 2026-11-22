@@ -62,3 +62,21 @@
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.053Z"}
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.130Z"}
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.153Z"}
+{"id":142,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:31.091Z"}
+{"id":143,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:31.115Z"}
+{"id":144,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:31.130Z"}
+{"id":145,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:38.755Z"}
+{"id":146,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:38.783Z"}
+{"id":147,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:38.801Z"}
+{"id":148,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:46.350Z"}
+{"id":149,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:46.372Z"}
+{"id":150,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:05:46.390Z"}
+{"id":151,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:06:23.401Z"}
+{"id":152,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:06:23.431Z"}
+{"id":153,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:06:23.447Z"}
+{"id":154,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:21.521Z"}
+{"id":155,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:21.542Z"}
+{"id":156,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:21.557Z"}
+{"id":157,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:31.381Z"}
+{"id":158,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:31.402Z"}
+{"id":159,"level":"info","message":"User has been registered","timestamp":"2026-11-22T16:08:31.417Z"}

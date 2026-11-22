@@ -1,14 +1,33 @@
 import type { Response } from 'express';
 import type { IUserService, UserRequest } from '../types';
+import type { Logger } from 'winston';
 
 export class AuthController {
   userService: IUserService;
+  logger: Logger;
 
-  constructor(userService: IUserService) {
+  constructor(userService: IUserService, logger: Logger) {
     this.userService = userService;
+    this.logger = logger;
   }
   async register(req: UserRequest, res: Response) {
-    await this.userService.create(req.body);
-    res.status(201).json({ message: 'User registered successfully' });
+    const { firstName, lastName, email, password } = req.body;
+    this.logger.debug('new user request', {
+      firstName,
+      lastName,
+      email,
+      password: '*******',
+    });
+    const user = await this.userService.create({
+      firstName,
+      lastName,
+      email,
+      password,
+    });
+    this.logger.info('User has been registered', { id: user.id });
+    res.status(201).json({
+      id: user.id,
+      message: 'User registered successfully',
+    });
   }
 }
