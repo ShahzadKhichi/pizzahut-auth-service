@@ -1,5 +1,5 @@
 import type { Response } from 'express';
-import type { IUserService, UserRequest } from '../types';
+import { type IUserService, type UserRequest } from '../types';
 import type { Logger } from 'winston';
 
 export class AuthController {

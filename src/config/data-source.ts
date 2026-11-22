@@ -12,8 +12,7 @@ export const AppDataSource = new DataSource({
   password: Config.DB_PASS ?? 'root',
   database: Config.DB_NAME ?? 'root',
   //don't use this in production, use migrations instead
-  synchronize:
-    Config.NODE_ENV === 'dev' || Config.NODE_ENV === 'test' ? true : false,
+  synchronize: false,
   logging: false,
   entities: [User],
   migrations: [],

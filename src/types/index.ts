@@ -10,8 +10,14 @@ export interface UserData {
   lastName: string;
   email: string;
   password: string;
+  role?: UserRole;
 }
 
 export interface UserRequest extends Request {
   body: UserData;
+}
+
+export enum UserRole {
+  CUSTOMER = 'customer',
+  ADMIN = 'admin',
 }
