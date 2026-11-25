@@ -125,6 +125,23 @@ describe('POST /auth/register', () => {
       expect(users[0]).toHaveProperty('role');
       expect(users[0]?.role).toBe(UserRole.CUSTOMER);
     });
+
+    it('should store a hashed password', async () => {
+      const user = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: 'shahzad@khichi.com',
+        password: 'password123',
+      };
+      //Act
+      await request(app).post('/auth/register').send(user);
+
+      const userRepository = connection.getRepository(User);
+      const users: UserData[] = await userRepository.find();
+
+      //Assert
+      expect(users[0]?.password).not.toBe(user.password);
+    });
   });
 
   describe('Given missing fields', () => {});

@@ -18,11 +18,13 @@ export class AuthController {
       email,
       password: '*******',
     });
+
+    const hashedPassword = '*****' + password; //hash with bcrypt
     const user = await this.userService.create({
       firstName,
       lastName,
       email,
-      password,
+      password: hashedPassword,
     });
     this.logger.info('User has been registered', { id: user.id });
     res.status(201).json({
