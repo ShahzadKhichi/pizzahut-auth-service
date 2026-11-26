@@ -14,14 +14,15 @@ export class UserService implements IUserService {
     this.logger = logger;
   }
   async create(user: UserData) {
-    try {
-      const userRepository = AppDataSource.getRepository(User);
-      const newUser = await userRepository.save(user);
-      return newUser;
-    } catch (err) {
-      this.logger.debug(err);
-      const error = creatHttpError(500, 'Failed to save in user in database');
-      throw error;
+    const userRepository = AppDataSource.getRepository(User);
+    const oldUser = await userRepository.findOne({
+      where: { email: user.email },
+    });
+    if (oldUser) {
+      const err = creatHttpError(400, 'Email already exist!');
+      throw err;
     }
+    const newUser = await userRepository.save(user);
+    return newUser;
   }
 }

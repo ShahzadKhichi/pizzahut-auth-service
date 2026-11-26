@@ -149,19 +149,21 @@ describe('POST /auth/register', () => {
 
     it('should return status code of 400 if email is already present', async () => {
       //arrange
-      const user = {
+      const user: UserData = {
         firstName: 'Shahzad',
         lastName: 'Khichi',
         email: 'shahzad@khichi.com',
         password: 'password123',
+        role: UserRole.CUSTOMER,
       };
 
       const userRepository = connection.getRepository(User);
+
       await userRepository.save({ ...user, role: UserRole.CUSTOMER });
+
       //Act
 
       const response = await request(app).post('/auth/register').send(user);
-
       //Assert
       expect(response.statusCode).toBe(400);
     });

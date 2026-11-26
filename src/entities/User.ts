@@ -9,7 +9,7 @@ export class User {
   firstName: string;
   @Column('varchar')
   lastName: string;
-  @Column('varchar')
+  @Column('varchar', { unique: true })
   email: string;
   @Column('varchar')
   password: string;

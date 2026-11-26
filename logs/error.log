@@ -42,3 +42,17 @@
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.053Z"}
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.130Z"}
 {"level":"error","message":"Cannot save, given value must be an entity, instead \"undefined\" is given.","timestamp":"2026-11-20T02:12:14.153Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:06:09.118Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:08:24.926Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:08:53.784Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:09:54.050Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:10:40.355Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:11:36.328Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:11:47.657Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:13:03.606Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:13:20.951Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:13:50.471Z"}
+{"level":"error","message":"Failed to save in user in database","timestamp":"2026-11-26T17:15:03.621Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-11-26T17:16:23.381Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-11-26T17:16:45.261Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-11-26T17:18:45.788Z"}
