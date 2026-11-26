@@ -146,6 +146,25 @@ describe('POST /auth/register', () => {
       expect(users[0]?.password).not.toBe(user.password);
       expect(users[0]?.password).toHaveLength(60);
     });
+
+    it('should return status code of 400 if email is already present', async () => {
+      //arrange
+      const user = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: 'shahzad@khichi.com',
+        password: 'password123',
+      };
+
+      const userRepository = connection.getRepository(User);
+      await userRepository.save({ ...user, role: UserRole.CUSTOMER });
+      //Act
+
+      const response = await request(app).post('/auth/register').send(user);
+
+      //Assert
+      expect(response.statusCode).toBe(400);
+    });
   });
 
   describe('Given missing fields', () => {});
