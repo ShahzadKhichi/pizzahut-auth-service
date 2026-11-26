@@ -19,8 +19,9 @@ export class AuthController {
       email,
       password: '*******',
     });
-
-    const hashedPassword = await bcrypt.hash(password, 10);
+    //salts rounds
+    const saltRounds = 10;
+    const hashedPassword = await bcrypt.hash(password, saltRounds);
     const user = await this.userService.create({
       firstName,
       lastName,
