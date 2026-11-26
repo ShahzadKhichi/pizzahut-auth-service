@@ -1,6 +1,7 @@
 import type { Response } from 'express';
 import { type IUserService, type UserRequest } from '../types';
 import type { Logger } from 'winston';
+import bcrypt from 'bcrypt';
 
 export class AuthController {
   userService: IUserService;
@@ -19,7 +20,7 @@ export class AuthController {
       password: '*******',
     });
 
-    const hashedPassword = '*****' + password; //hash with bcrypt
+    const hashedPassword = await bcrypt.hash(password, 10);
     const user = await this.userService.create({
       firstName,
       lastName,

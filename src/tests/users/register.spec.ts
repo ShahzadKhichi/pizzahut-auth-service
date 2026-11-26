@@ -140,7 +140,11 @@ describe('POST /auth/register', () => {
       const users: UserData[] = await userRepository.find();
 
       //Assert
+      // console.log(users[0]?.password);
+      // if(users[0]?.password)
+      // users[0].password="123";
       expect(users[0]?.password).not.toBe(user.password);
+      expect(users[0]?.password).toHaveLength(60);
     });
   });
 

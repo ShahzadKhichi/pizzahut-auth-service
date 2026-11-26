@@ -3,6 +3,7 @@ import path from 'path';
 
 config({
   path: path.join(import.meta.dirname, `../../.env.${process.env.NODE_ENV}`),
+  quiet: true,
 });
 
 const { PORT, DB_HOST, DB_USERNAME, DB_PASS, DB_NAME, DB_PORT } = process.env;
