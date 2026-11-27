@@ -2,6 +2,9 @@ import type { Response } from 'express';
 import { type IUserService, type UserRequest } from '../types';
 import type { Logger } from 'winston';
 import bcrypt from 'bcrypt';
+import { validationResult } from 'express-validator';
+import createHttpError from 'http-errors';
+// import createHttpError from 'http-errors';
 
 export class AuthController {
   userService: IUserService;
@@ -12,6 +15,16 @@ export class AuthController {
     this.logger = logger;
   }
   async register(req: UserRequest, res: Response) {
+    // if(!email)
+    // {
+    //   const err=createHttpError(400,"Email is required")
+    //   throw err;
+    // }
+    const result = validationResult(req);
+    if (!result.isEmpty()) {
+      throw createHttpError(400, { errors: result.array() });
+    }
+
     const { firstName, lastName, email, password } = req.body;
     this.logger.debug('new user request', {
       firstName,

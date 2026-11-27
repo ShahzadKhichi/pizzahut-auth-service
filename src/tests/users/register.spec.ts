@@ -169,5 +169,19 @@ describe('POST /auth/register', () => {
     });
   });
 
-  describe('Given missing fields', () => {});
+  describe('Given missing fields', () => {
+    it('should return 400 status code if email is missing', async () => {
+      //arrange
+      const user: UserData = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: '',
+        password: 'password123',
+      };
+      //Act
+      const response = await request(app).post('/auth/register').send(user);
+      //Assert
+      expect(response.statusCode).toBe(400);
+    });
+  });
 });
