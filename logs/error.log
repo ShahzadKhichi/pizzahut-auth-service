@@ -78,3 +78,28 @@
 {"level":"error","message":"Email is missing","timestamp":"2026-11-27T17:29:10.175Z"}
 {"level":"error","message":"Email already exist!","timestamp":"2026-11-27T17:30:21.141Z"}
 {"level":"error","message":"Bad Request","timestamp":"2026-11-27T17:30:21.177Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:00:38.926Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:00:38.963Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:01:31.051Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:01:31.083Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:01:57.226Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:01:57.259Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:03:33.373Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:03:33.407Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:03:37.237Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:03:37.272Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:04:14.481Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:04:14.525Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:04:51.574Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:04:51.612Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:05:43.043Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:05:43.077Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:06:00.394Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:06:00.425Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:08:25.509Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:08:25.540Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:09:10.984Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:09:11.020Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:09:11.058Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-01T17:09:29.283Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-01T17:09:29.315Z"}

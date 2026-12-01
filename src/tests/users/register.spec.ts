@@ -184,4 +184,27 @@ describe('POST /auth/register', () => {
       expect(response.statusCode).toBe(400);
     });
   });
+
+  describe('Given fields are not in proper format', () => {
+    it('should trim the email field', async () => {
+      //arrange
+      const user: UserData = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: '  shahzadkhichi.com ',
+        password: 'password123',
+      };
+      //Act
+      await request(app).post('/auth/register').send(user);
+      const userRepository = connection.getRepository(User);
+      const new_user: UserData | null = await userRepository.findOne({
+        where: { email: user.email.trim() },
+      });
+      //Assert
+
+      console.log(new_user);
+
+      expect(new_user).toBeTruthy();
+    });
+  });
 });

@@ -1,3 +1,3 @@
 import { body } from 'express-validator';
 
-export default [body('email').notEmpty()];
+export default [body('email').notEmpty().trim()];
