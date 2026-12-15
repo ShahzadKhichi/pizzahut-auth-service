@@ -12,6 +12,7 @@ import { DataSource } from 'typeorm';
 import { AppDataSource } from '../../config/data-source';
 import { User } from '../../entities/User';
 import { UserRole, type UserData } from '../../types';
+import { isJwt } from '../utils';
 
 describe('POST /auth/register', () => {
   let connection: DataSource;
@@ -44,7 +45,6 @@ describe('POST /auth/register', () => {
       };
       //Act
       const response = await request(app).post('/auth/register').send(user);
-
       //Assert
       expect(response.status).toBe(201);
     });
@@ -195,6 +195,9 @@ describe('POST /auth/register', () => {
       });
       expect(accessToken).not.toBeNull();
       expect(refreshToken).not.toBeNull();
+
+      expect(isJwt(accessToken)).toBe(true);
+      expect(isJwt(refreshToken)).toBe(true);
     });
   });
 

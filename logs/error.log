@@ -119,3 +119,262 @@
 {"level":"error","message":"Bad Request","timestamp":"2026-12-15T13:51:46.596Z"}
 {"level":"error","message":"Email already exist!","timestamp":"2026-12-15T13:54:49.671Z"}
 {"level":"error","message":"Bad Request","timestamp":"2026-12-15T13:54:49.865Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T13:56:18.348Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T13:56:18.539Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T13:59:51.569Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T13:59:51.765Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:00:00.187Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:00:00.399Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:00:57.694Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:00:57.874Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:01:06.703Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:01:06.881Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:01:13.013Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:01:13.193Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:01:43.824Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:01:44.033Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:01:58.624Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:01:58.855Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:08:58.915Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:08:59.158Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:09:33.032Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token 'k', \"k�\u001a�\u001f!y\u0012!~\"... is not valid JSON","stack":"SyntaxError: Unexpected token 'k', \"k�\u001a�\u001f!y\u0012!~\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:27:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:25:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:09:33.180Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:09:33.218Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.147Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.318Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.462Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.611Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.756Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:11.900Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:10:12.062Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:12.205Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:10:12.237Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:10:12.382Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:19.273Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:19.543Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:19.683Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:19.830Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:19.974Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:20.124Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:11:20.265Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:20.408Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:11:20.443Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:20.585Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:26.285Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:26.534Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:26.678Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:26.823Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:26.971Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:27.111Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:11:27.255Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:27.394Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:11:27.426Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:11:27.574Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:24.789Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:24.988Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:25.139Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:25.296Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:25.443Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:25.600Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:12:25.750Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:25.905Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:12:25.944Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:12:26.104Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.040Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.211Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.355Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.502Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.649Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:23.795Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:13:23.945Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:24.092Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:13:24.128Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:13:24.277Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:13:56.389Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:13:56.623Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:32.302Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:32.477Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:32.779Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:33.117Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:33.310Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:33.468Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:14:33.616Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:33.759Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:14:33.791Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:14:33.937Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.121Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.313Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.475Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.639Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.808Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:11.949Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:15:12.085Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:12.223Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:15:12.253Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:15:12.402Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:53.778Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:54.063Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:54.226Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:54.394Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:54.589Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:54.752Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:16:54.978Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:55.131Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:16:55.167Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:16:55.396Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:56.220Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:56.400Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:56.562Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:56.765Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:56.927Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:57.072Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:17:57.224Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:57.372Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:17:57.408Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:17:57.559Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:10.920Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:11.114Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:11.265Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:11.419Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:11.565Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:11.718Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:18:11.874Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:12.021Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:18:12.052Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:18:12.201Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:17.776Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:17.979Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:18.129Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:18.291Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:18.444Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:18.638Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:19:18.789Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:18.979Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:19:19.007Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:19.182Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:50.351Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:50.563Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:50.863Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:51.102Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:51.306Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:51.473Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:19:51.616Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:51.757Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:19:51.790Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:51.936Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:53.641Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:53.838Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:53.977Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:54.126Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:54.277Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:54.426Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:19:54.572Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:54.714Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:19:54.746Z"}
+{"level":"error","message":"secretOrPrivateKey must be an asymmetric key when using RS256","timestamp":"2026-12-15T14:19:54.892Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.071Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.391Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.539Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.689Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.832Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:25.991Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:24:26.138Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:26.282Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:24:26.315Z"}
+{"level":"error","message":"privateKey is not defined","timestamp":"2026-12-15T14:24:26.476Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:47.938Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:47.940Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.120Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.121Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.263Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.263Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.412Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.413Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.562Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.562Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.709Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.710Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:25:48.851Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:48.986Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:48.986Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:25:49.017Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:25:49.164Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:25:49.165Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:00.720Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:00.723Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:01.047Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:01.049Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:01.356Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:01.357Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:01.532Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:01.533Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:01.757Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:01.757Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:01.902Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:01.902Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:26:02.042Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:02.180Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:02.180Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:26:02.212Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:26:02.395Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:26:02.396Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:00.694Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:00.696Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:00.971Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:00.972Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:01.111Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:01.112Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:01.256Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:01.257Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:01.406Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:01.406Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:01.554Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:01.555Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:28:01.705Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:01.844Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:01.844Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:28:01.873Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:28:02.017Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:28:02.017Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:32.749Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:32.751Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:33.243Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:33.243Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:33.465Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:33.465Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:33.636Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:33.637Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:33.777Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:33.777Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:33.942Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:33.942Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:31:34.088Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:34.228Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:34.228Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:31:34.259Z"}
+{"level":"error","message":"Error reading private key: __dirname is not defined","stack":"ReferenceError: __dirname is not defined\n    at AuthController.register (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/controller/AuthController.ts:54:43)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:31:34.407Z"}
+{"level":"error","message":"Private key not found","timestamp":"2026-12-15T14:31:34.408Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:32:04.386Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '*', \"*\u0013���*��m�\"... is not valid JSON","stack":"SyntaxError: Unexpected token '*', \"*\u0013���*��m�\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:27:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:25:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:32:04.539Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:32:04.577Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:32:36.577Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '\u0019', \"\u0019�.�ː�\u0005j\u0018n\"... is not valid JSON","stack":"SyntaxError: Unexpected token '\u0019', \"\u0019�.�ː�\u0005j\u0018n\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:27:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:25:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:32:36.782Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:32:36.816Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:33:38.906Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '\u0003', \"\u0003t\u000e��\u0002���\"... is not valid JSON","stack":"SyntaxError: Unexpected token '\u0003', \"\u0003t\u000e��\u0002���\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:29:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:27:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:33:39.051Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:33:39.085Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:34:54.258Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '�', \"�{x\u001e��T/.\\\"... is not valid JSON","stack":"SyntaxError: Unexpected token '�', \"�{x\u001e��T/.\\\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:30:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:28:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:34:54.413Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:34:54.452Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:34:57.989Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '&', \"&��'�٭1x��\"... is not valid JSON","stack":"SyntaxError: Unexpected token '&', \"&��'�٭1x��\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:30:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:28:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:34:58.154Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:34:58.193Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:36:37.613Z"}
+{"level":"error","message":"Invalid JWT token: Unexpected token '\u000f', \"\u000f\u0017\u000e�k�b�O�\"... is not valid JSON","stack":"SyntaxError: Unexpected token '\u000f', \"\u000f\u0017\u000e�k�b�O�\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at /home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:30:12\n    at Array.forEach (<anonymous>)\n    at isJwt (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/utils/index.ts:28:11)\n    at Object.<anonymous> (/home/msk/Desktop/vs_code/pizzahut/auth-serivce/src/tests/users/register.spec.ts:200:14)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-15T14:36:37.772Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:36:37.814Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:37:03.152Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:37:03.337Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:37:22.712Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:37:22.924Z"}
+{"level":"error","message":"Email already exist!","timestamp":"2026-12-15T14:37:51.745Z"}
+{"level":"error","message":"Bad Request","timestamp":"2026-12-15T14:37:51.969Z"}

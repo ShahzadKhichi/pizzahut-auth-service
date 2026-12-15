@@ -1,9 +1,14 @@
+import path from 'path';
+import fs from 'fs';
 import type { Response } from 'express';
 import { type IUserService, type UserRequest } from '../types';
 import type { Logger } from 'winston';
 import bcrypt from 'bcrypt';
 import { validationResult } from 'express-validator';
 import createHttpError from 'http-errors';
+import { sign, type JwtPayload } from 'jsonwebtoken';
+import logger from '../config/logger';
+
 // import createHttpError from 'http-errors';
 
 export class AuthController {
@@ -42,15 +47,39 @@ export class AuthController {
       password: hashedPassword,
     });
     this.logger.info('User has been registered', { id: user.id });
+    let privateKey: Buffer;
+    try {
+      privateKey = fs.readFileSync(
+        path.join(import.meta.dirname, '../../certs/private.pem'),
+      );
+    } catch (err) {
+      logger.error('Error reading private key:', err);
+      throw createHttpError(500, 'Private key not found');
+      return;
+    }
+    const payload: JwtPayload = {
+      sub: String(user.id),
+      role: user.role,
+    };
 
-    const accessToken = 'aslgjkapsoij';
-    const refreshToken = 'aslgjkapsoij';
+    const accessToken = sign(payload, privateKey, {
+      algorithm: 'RS256',
+      issuer: 'auth-servicer',
+      expiresIn: '1d',
+    });
+    const refreshToken = sign(payload, privateKey, {
+      algorithm: 'RS256',
+      issuer: 'auth-servicer',
+      expiresIn: '7d',
+    });
     res.cookie('accessToken', accessToken, {
+      domain: 'localhost',
       httpOnly: true,
       sameSite: 'strict',
       maxAge: 24 * 60 * 60 * 1000, // 1 day in milliseconds
     });
     res.cookie('refreshToken', refreshToken, {
+      domain: 'localhost',
       httpOnly: true,
       sameSite: 'strict',
       maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days in milliseconds
