@@ -30,6 +30,7 @@ describe('POST /auth/register', () => {
     // Close the database connection after running the tests
     await connection.destroy();
   });
+
   describe('Given all fields', () => {
     it('should return 201', async () => {
       //AAA
@@ -166,6 +167,34 @@ describe('POST /auth/register', () => {
       const response = await request(app).post('/auth/register').send(user);
       //Assert
       expect(response.statusCode).toBe(400);
+    });
+
+    it('should return access token and refresh token in cookies', async () => {
+      //arrange
+      const user: UserData = {
+        firstName: 'Shahzad',
+        lastName: 'Khichi',
+        email: 'shahzad@khichi.com',
+        password: 'password123',
+      };
+      interface Headers {
+        'set-cookie'?: string[];
+      }
+      let accessToken = null;
+      let refreshToken = null;
+      //Act
+      const response = await request(app).post('/auth/register').send(user);
+      //Assert
+      const cookies = (response.headers as Headers)['set-cookie'] || [];
+      cookies.forEach((cookie) => {
+        if (cookie.startsWith('accessToken=')) {
+          accessToken = cookie.split(';')[0]?.split('=')[1] ?? '';
+        } else if (cookie.startsWith('refreshToken=')) {
+          refreshToken = cookie.split(';')[0]?.split('=')[1];
+        }
+      });
+      expect(accessToken).not.toBeNull();
+      expect(refreshToken).not.toBeNull();
     });
   });
 

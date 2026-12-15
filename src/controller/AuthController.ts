@@ -42,6 +42,20 @@ export class AuthController {
       password: hashedPassword,
     });
     this.logger.info('User has been registered', { id: user.id });
+
+    const accessToken = 'aslgjkapsoij';
+    const refreshToken = 'aslgjkapsoij';
+    res.cookie('accessToken', accessToken, {
+      httpOnly: true,
+      sameSite: 'strict',
+      maxAge: 24 * 60 * 60 * 1000, // 1 day in milliseconds
+    });
+    res.cookie('refreshToken', refreshToken, {
+      httpOnly: true,
+      sameSite: 'strict',
+      maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days in milliseconds
+    });
+
     res.status(201).json({
       id: user.id,
       message: 'User registered successfully',
